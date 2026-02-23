@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>SMK Radar </title>
+  <!-- Google Font & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar dengan logo bulat -->
+  <nav class="navbar">
+    <div class="logo">
+      <!-- Logo perusahaan dengan bentuk bulat -->
+      <img src="LOGO PErusahaan.jpg" alt="Logo SMK Radar" class="logo-img">
+      <h1>SMK <span>Radar</span></h1>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Beranda</a>
+      <a href="#visi-misi">Visi Misi</a>
+      <a href="#jurusan">Jurusan</a>
+      <a href="#ekskul">Ekstrakurikuler</a>
+      <a href="#prestasi">Prestasi</a>
+      <a href="#spmb">SPMB</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+    <!-- Mobile menu button (hamburger) -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Selamat Datang di <span>SMK Radar</span></h2>
+      <p>Sekolah Menengah Kejuruan unggulan dengan 4 jurusan kompeten dan puluhan ekstrakurikuler kreatif. Siapkan masa depanmu bersama kami!</p>
+      <a href="#spmb" class="btn">Info PPDB <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Visi Misi -->
+  <section id="visi-misi">
+    <h2 class="section-title">Visi & Misi</h2>
+    <div class="visi-misi-container">
+      <div class="visi-card">
+        <i class="fas fa-eye"></i>
+        <h3>Visi</h3>
+        <p>Menjadi SMK unggulan yang menghasilkan lulusan berkarakter, kompeten, dan siap bersaing di era global dengan berlandaskan iman dan takwa.</p>
+      </div>
+      <div class="misi-card">
+        <i class="fas fa-bullseye"></i>
+        <h3>Misi</h3>
+        <ul>
+          <li>Menyelenggarakan pendidikan vokasi berkualitas sesuai kebutuhan industri.</li>
+          <li>Membentuk peserta didik yang disiplin, kreatif, dan berjiwa wirausaha.</li>
+          <li>Mengembangkan sarana prasarana pembelajaran berbasis teknologi.</li>
+          <li>Menjalin kerjasama dengan dunia usaha dan industri.</li>
+          <li>Menanamkan nilai-nilai kebangsaan dan karakter Pancasila.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jurusan (flip card interaktif) -->
+  <section id="jurusan">
+    <h2 class="section-title">Kompetensi Keahlian</h2>
+    <div class="jurusan-grid">
+      <!-- TKJ -->
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <i class="fas fa-network-wired"></i>
+            <h3>TKJ</h3>
+          </div>
+          <div class="flip-back">
+            <h4>Teknik Komputer & Jaringan</h4>
+            <p>Belajar merakit PC, instalasi LAN, konfigurasi server, keamanan jaringan, dan administrasi sistem. Siap jadi teknisi atau network engineer.</p>
+            <small>👉 klik balik</small>
+          </div>
+        </div>
+      </div>
+      <!-- AKL -->
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <i class="fas fa-calculator"></i>
+            <h3>AKL</h3>
+          </div>
+          <div class="flip-back">
+            <h4>Akuntansi & Keuangan Lembaga</h4>
+            <p>Menguasai siklus akuntansi, pembukuan, perpajakan, dan software akuntansi. Lulusan siap kerja di perusahaan atau jadi entrepreneur.</p>
+            <small>👉 klik balik</small>
+          </div>
+        </div>
+      </div>
+      <!-- DKV -->
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <i class="fas fa-paint-brush"></i>
+            <h3>DKV</h3>
+          </div>
+          <div class="flip-back">
+            <h4>Desain Komunikasi Visual</h4>
+            <p>Belajar desain grafis, ilustrasi, fotografi, videografi, animasi, dan UI/UX. Jadi kreator visual handal dengan portofolio profesional.</p>
+            <small>👉 klik balik</small>
+          </div>
+        </div>
+      </div>
+      <!-- MPLB -->
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <i class="fas fa-briefcase"></i>
+            <h3>MPLB</h3>
+          </div>
+          <div class="flip-back">
+            <h4>Manajemen Perkantoran & Layanan Bisnis</h4>
+            <p>Belajar administrasi perkantoran, manajemen arsip, humas, dan layanan bisnis. Siap menjadi tenaga administrasi profesional.</p>
+            <small>👉 klik balik</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ekstrakurikuler (dengan filter interaktif) -->
+  <section id="ekskul">
+    <h2 class="section-title">Ekstrakurikuler <span style="color: #C62828;">30+</span></h2>
+    
+    <!-- Filter Buttons -->
+    <div class="filter-container" id="filterButtons">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="olahraga">Olahraga</button>
+      <button class="filter-btn" data-filter="kesenian">Kesenian</button>
+      <button class="filter-btn" data-filter="akademik">Akademik</button>
+      <button class="filter-btn" data-filter="keterampilan">Keterampilan</button>
+    </div>
+
+    <!-- Grid Ekskul -->
+    <div class="ekskul-grid" id="ekskulGrid">
+      <!-- Data ekskul (sama seperti sebelumnya) -->
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-futbol"></i><h4>Futsal</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-basketball-ball"></i><h4>Basket</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-volleyball-ball"></i><h4>Voli</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-table-tennis"></i><h4>Bulu Tangkis</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-user-ninja"></i><h4>Pencak Silat</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-khanda"></i><h4>Karate</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-medal"></i><h4>Taekwondo</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-mask"></i><h4>Tari Tradisional</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-music"></i><h4>Modern Dance</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-microphone-alt"></i><h4>Paduan Suara</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-theater-masks"></i><h4>Teater</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-guitar"></i><h4>Band</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-camera-retro"></i><h4>Fotografi</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-pen-fancy"></i><h4>Jurnalistik</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-robot"></i><h4>Robotik</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-laptop-code"></i><h4>Komputer</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-language"></i><h4>Bahasa Inggris</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-campground"></i><h4>Pramuka</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-flag"></i><h4>Paskibra</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-heartbeat"></i><h4>PMR</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-utensils"></i><h4>Tata Boga</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-seedling"></i><h4>Kewirausahaan</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-swimmer"></i><h4>Renang</h4><span class="category-tag">Olahraga</span></div>
+      <div class="ekskul-card" data-category="kesenian"><i class="fas fa-paint-brush"></i><h4>Seni Lukis</h4><span class="category-tag">Kesenian</span></div>
+      <div class="ekskul-card" data-category="akademik"><i class="fas fa-globe"></i><h4>Bahasa Jepang</h4><span class="category-tag">Akademik</span></div>
+      <div class="ekskul-card" data-category="keterampilan"><i class="fas fa-hiking"></i><h4>Pecinta Alam</h4><span class="category-tag">Keterampilan</span></div>
+      <div class="ekskul-card" data-category="olahraga"><i class="fas fa-bicycle"></i><h4>Sepeda</h4><span class="category-tag">Olahraga</span></div>
+    </div>
+    <p style="text-align:center; margin-top:2rem; font-weight:300;">✨ klik tombol filter untuk menjelajahi ✨</p>
+  </section>
+
+  <!-- Prestasi Section -->
+  <section id="prestasi">
+    <h2 class="section-title">Prestasi Terbaru</h2>
+    <div class="prestasi-grid">
+      <div class="prestasi-card">
+        <i class="fas fa-trophy"></i>
+        <h3>Juara 1 LKS Tingkat Kabupaten</h3>
+        <p>Bidang IT Network Systems Administration oleh Ananda Putra (TKJ)</p>
+      </div>
+      <div class="prestasi-card">
+        <i class="fas fa-medal"></i>
+        <h3>Juara 2 Futsal Antar SMK</h3>
+        <p>Tim futsal SMK Radar meraih posisi runner-up se-Kota</p>
+      </div>
+      <div class="prestasi-card">
+        <i class="fas fa-palette"></i>
+        <h3>Desain Poster Terbaik</h3>
+        <p>Lomba desain grafis tingkat provinsi diraih oleh Siti (DKV)</p>
+      </div>
+      <div class="prestasi-card">
+        <i class="fas fa-robot"></i>
+        <h3>Harapan 1 Robotik</h3>
+        <p>Tim robotik berhasil masuk final di ajang regional</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPMB Section (Penerimaan Murid Baru) -->
+  <section id="spmb">
+    <h2 class="section-title">Penerimaan Peserta Didik Baru <br> <span style="font-size: 1.5rem;">Tahun Ajaran 2025/2026</span></h2>
+    <div class="spmb-container">
+      <div class="spmb-info">
+        <i class="fas fa-calendar-alt"></i>
+        <h3>Pendaftaran</h3>
+        <p>1 Maret - 30 Juni 2025</p>
+      </div>
+      <div class="spmb-info">
+        <i class="fas fa-file-alt"></i>
+        <h3>Persyaratan</h3>
+        <p>Ijazah/SKL, KK, Akta, Pasfoto</p>
+      </div>
+      <div class="spmb-info">
+        <i class="fas fa-phone-alt"></i>
+        <h3>Kontak Person</h3>
+        <p>Adhitya (Panitia PPDB)</p>
+        <p><a href="tel:08123456789" style="color: #C62828; text-decoration: none; font-weight: 600;">0812-3456-789</a> (WA/Telp)</p>
+      </div>
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="#" class="btn">Daftar Online <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Galeri interaktif mini -->
+  <section id="galeri">
+    <h2 class="section-title">Galeri Kegiatan</h2>
+    <div class="gallery-preview">
+      <div class="gallery-item"><i class="fas fa-futbol"></i> <span>Futsal</span></div>
+      <div class="gallery-item"><i class="fas fa-laptop"></i> <span>TKJ</span></div>
+      <div class="gallery-item"><i class="fas fa-paint-brush"></i> <span>DKV</span></div>
+      <div class="gallery-item"><i class="fas fa-calculator"></i> <span>AKL</span></div>
+      <div class="gallery-item"><i class="fas fa-campground"></i> <span>Pramuka</span></div>
+      <div class="gallery-item"><i class="fas fa-music"></i> <span>Band</span></div>
+    </div>
+  </section>
+
+  <!-- Footer / Kontak -->
+  <footer id="kontak">
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+    <p><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 123, Jakarta</p>
+    <p><i class="fas fa-phone-alt"></i> (021) 1234-5678 | <i class="fas fa-envelope"></i> info@smkradar.sch.id</p>
+    <p style="margin-top:1.5rem; font-size:0.9rem;">&copy; 2025 SMK Radar. Created with <i class="fas fa-heart" style="color:#C62828;"></i> untuk tugas interaktif.</p>
+  </footer>
+
+  <!-- JS Eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
